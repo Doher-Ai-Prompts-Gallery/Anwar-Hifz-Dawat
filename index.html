@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পবিত্র কুরআন খতম ও পাগড়ি প্রদান অনুষ্ঠান - আনওয়ার আলি পিয়াদা</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Bengali & Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Galada&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Firebase Compat SDKs (App, Firestore, Messaging) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldDeep: '#042f24',
+                        emeraldRich: '#064e3b',
+                        emeraldMid: '#047857',
+                        goldLight: '#fef08a',
+                        goldMain: '#d4af37',
+                        goldDark: '#aa8220',
+                        creamBg: '#fdfbf7',
+                        creamCard: '#f7f3e8'
+                    },
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', 'sans-serif'],
+                        serifBn: ['"Noto Serif Bengali"', 'serif'],
+                        calligraphy: ['"Galada"', 'cursive'],
+                        arabic: ['"Amiri"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Islamic Arabesque & Geometric Patterns */
+        .islamic-pattern {
+            background-color: #042f24;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.16) 1.5px, transparent 1.5px),
+                              radial-gradient(rgba(212, 175, 55, 0.1) 1.5px, #042f24 1.5px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+
+        .cream-pattern {
+            background-color: #fdfbf7;
+            background-image: linear-gradient(30deg, rgba(212, 175, 55, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(212, 175, 55, 0.06) 87.5%, rgba(212, 175, 55, 0.06)),
+                              linear-gradient(150deg, rgba(212, 175, 55, 0.06) 12%, transparent 12.5%, transparent 87%, rgba(212, 175, 55, 0.06) 87.5%, rgba(212, 175, 55, 0.06));
+            background-size: 60px 105px;
+        }
+
+        /* Swaying Lantern Animation */
+        @keyframes sway {
+            0%, 100% { transform: rotate(-4deg); }
+            50% { transform: rotate(4deg); }
+        }
+        .lantern-sway-1 {
+            transform-origin: top center;
+            animation: sway 4.5s ease-in-out infinite;
+        }
+        .lantern-sway-2 {
+            transform-origin: top center;
+            animation: sway 5.5s ease-in-out infinite reverse;
+        }
+
+        /* Gentle Floating Animation */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-9px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        /* Gold Shimmer Text */
+        .gold-shimmer {
+            background: linear-gradient(90deg, #aa8220 0%, #fef08a 45%, #d4af37 70%, #aa8220 100%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shimmer 4s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+
+        /* Islamic Arch Shape for Portrait */
+        .islamic-arch {
+            border-radius: 50% 50% 18px 18px / 34% 34% 18px 18px;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: all 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gold Ornamental Border */
+        .ornate-border {
+            border: 2px solid rgba(212, 175, 55, 0.55);
+            box-shadow: 0 10px 35px -5px rgba(4, 47, 36, 0.14), inset 0 0 20px rgba(212, 175, 55, 0.08);
+        }
+
+        /* Particle Canvas */
+        #particleCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 40;
+        }
+    
+/* ===== Premium invitation redesign: emerald, ivory & champagne ===== */
+:root {
+  --lux-emerald: #062d24;
+  --lux-emerald-2: #0b4938;
+  --lux-gold: #c9a64a;
+  --lux-gold-light: #f2df9b;
+  --lux-ivory: #fffdf7;
+  --lux-ink: #17392f;
+  --lux-shadow: 0 18px 50px rgba(4, 35, 27, .12);
+}
+html { scroll-behavior: smooth; }
+body {
+  background-color: #f7f4eb !important;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(201,166,74,.10), transparent 25%),
+    radial-gradient(circle at 92% 70%, rgba(11,73,56,.08), transparent 28%),
+    linear-gradient(135deg, #fbf9f2 0%, #f2eee2 100%) !important;
+  color: var(--lux-ink);
+}
+::selection { background: var(--lux-gold); color: var(--lux-emerald); }
+a, button { -webkit-tap-highlight-color: transparent; }
+button, a { transition: all .25s ease; }
+header.islamic-pattern {
+  background-color: var(--lux-emerald) !important;
+  background-image:
+    radial-gradient(circle at 50% 15%, rgba(201,166,74,.16), transparent 38%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 2px, transparent 2px 12px),
+    linear-gradient(145deg, #0b4938, #031e18 75%) !important;
+  border-bottom: 5px solid var(--lux-gold) !important;
+}
+header h1 { text-wrap: balance; letter-spacing: -.02em; }
+header .gold-shimmer {
+  background-image: linear-gradient(100deg, #c9a64a, #fff0b5 45%, #d6b85d 75%, #9e7b2e) !important;
+}
+header .inline-flex.rounded-full { box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+main { isolation: isolate; }
+main > section {
+  scroll-margin-top: 90px;
+}
+main section.bg-white,
+main section .bg-white {
+  border-radius: 26px !important;
+}
+.ornate-border {
+  border: 1px solid rgba(201,166,74,.55) !important;
+  box-shadow: var(--lux-shadow), inset 0 0 0 5px rgba(201,166,74,.035) !important;
+}
+main > section.reveal.bg-white,
+#media-gallery, #dua-wall {
+  background: linear-gradient(145deg, #fffefa, #f8f4e9) !important;
+  border: 1px solid rgba(201,166,74,.5) !important;
+  box-shadow: 0 16px 44px rgba(5,45,36,.10), inset 0 0 0 5px rgba(201,166,74,.035) !important;
+}
+main > section:nth-of-type(2) {
+  background: linear-gradient(130deg, #0b4938, #04271e 78%) !important;
+  border: 1px solid var(--lux-gold) !important;
+  box-shadow: 0 22px 55px rgba(3,30,23,.22) !important;
+}
+main h3 { text-wrap: balance; }
+main > section:nth-of-type(3) .grid > div,
+#mediaGalleryGrid > div {
+  border-radius: 22px !important;
+  border: 1px solid rgba(201,166,74,.42) !important;
+  box-shadow: 0 10px 28px rgba(5,45,36,.08) !important;
+  transition: transform .25s ease, box-shadow .25s ease !important;
+}
+main > section:nth-of-type(3) .grid > div:hover,
+#mediaGalleryGrid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(5,45,36,.14) !important;
+}
+#media-gallery form, #dua-wall form {
+  border-radius: 20px !important;
+}
+input, select, textarea {
+  border-radius: 13px !important;
+  border-color: rgba(11,73,56,.22) !important;
+  background-color: #fffefa !important;
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--lux-gold) !important;
+  box-shadow: 0 0 0 3px rgba(201,166,74,.18) !important;
+  outline: none !important;
+}
+button[type="submit"], #mediaSubmitBtn, #duaSubmitBtn {
+  border-radius: 14px !important;
+  box-shadow: 0 8px 20px rgba(4,45,36,.16);
+}
+button[type="submit"]:hover, #mediaSubmitBtn:hover, #duaSubmitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(4,45,36,.22);
+}
+#duaList > div {
+  border-radius: 16px !important;
+  border-left: 3px solid var(--lux-gold) !important;
+}
+footer.islamic-pattern {
+  background-color: var(--lux-emerald) !important;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(201,166,74,.18), transparent 45%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 2px, transparent 2px 12px),
+    linear-gradient(145deg, #0b4938, #031e18) !important;
+  border-top: 5px solid var(--lux-gold) !important;
+}
+#firebaseGuideModal > div {
+  box-shadow: 0 25px 80px rgba(0,0,0,.35) !important;
+}
+#toastBox {
+  box-shadow: 0 15px 40px rgba(0,0,0,.25) !important;
+}
+@media (max-width: 640px) {
+  header { padding-top: 18px !important; }
+  header .max-w-3xl { padding-top: 18px !important; padding-bottom: 38px !important; }
+  header h1 { font-size: clamp(1.55rem, 6vw, 2.15rem) !important; line-height: 1.45 !important; }
+  main { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; }
+  main > section { border-radius: 21px !important; }
+  #dua-wall, #media-gallery { padding: 20px !important; }
+  #countdownGrid > div { padding: 10px 5px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+</style>
+</head>
+<body class="cream-pattern text-emeraldDeep font-sans antialiased overflow-x-hidden selection:bg-goldMain selection:text-emeraldDeep">
+
+    <!-- Particle Canvas for Sparkles & Celebration Confetti -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Top Notification & Firebase Status Bar -->
+    <div class="sticky top-0 z-50 bg-emeraldDeep/95 backdrop-blur-md border-b border-goldMain/40 text-creamBg px-3 sm:px-6 py-2.5 shadow-lg">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+            <!-- Notification Permission & Quick Nav -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#media-gallery" class="hidden md:inline-flex items-center gap-1.5 text-goldLight hover:text-white transition">
+                    <i class="fa-solid fa-photo-film"></i> ছবি ও ভিডিও
+                </a>
+                <a href="#dua-wall" class="hidden md:inline-flex items-center gap-1.5 text-goldLight hover:text-white transition">
+                    <i class="fa-solid fa-hands-praying"></i> দোয়া ও বার্তা
+                </a>
+                <button id="notifPermBtn" onclick="requestNotificationPermission(true)" class="px-3 py-1 rounded-full bg-goldMain/20 hover:bg-goldMain/35 border border-goldMain text-goldLight font-semibold flex items-center gap-1.5 transition">
+                    <i id="notifBellIcon" class="fa-solid fa-bell animate-bounce"></i>
+                    <span id="notifBtnText">নোটিফিকেশন চালু করুন</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Permission Prompt Banner (Auto-shown if default) -->
+    <div id="notifBanner" class="hidden bg-gradient-to-r from-emeraldRich via-emeraldDeep to-emeraldRich border-b-2 border-goldMain text-creamBg px-4 py-3 shadow-xl relative z-40">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-goldMain/25 border border-goldMain flex items-center justify-center text-goldLight shrink-0">
+                    <i class="fa-solid fa-bell text-lg"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-goldLight text-sm sm:text-base">অনুষ্ঠানের নতুন ছবি ও ভিডিও আপলোডের নোটিফিকেশন পান!</p>
+                    <p class="text-xs text-creamBg/85">ওয়েবসাইটে নতুন ছবি বা ভিডিও লিংক আপলোড হলেই সাথে সাথে আপনার ফোনে নোটিফিকেশন চলে যাবে।</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+                <button onclick="requestNotificationPermission(true)" class="px-4 py-1.5 rounded-full bg-goldMain text-emeraldDeep font-bold text-xs sm:text-sm hover:bg-goldLight transition shadow">
+                    অনুমতি দিন (Allow)
+                </button>
+                <button onclick="dismissNotifBanner()" class="px-3 py-1.5 rounded-full bg-white/10 text-creamBg/80 hover:text-white text-xs">
+                    পরে
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Message Box (Replaces alert()) -->
+    <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-28 opacity-0 transition-all duration-500 max-w-sm bg-emeraldDeep text-creamBg border-2 border-goldMain rounded-2xl shadow-2xl p-4 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-goldMain/20 flex items-center justify-center text-goldLight shrink-0">
+            <i class="fa-solid fa-moon text-lg"></i>
+        </div>
+        <div>
+            <h4 id="toastTitle" class="font-bold text-goldLight text-sm">জাযাকাল্লাহু খাইরান!</h4>
+            <p id="toastMessage" class="text-xs text-creamBg/90 mt-0.5">আপনার বার্তা গ্রহণ করা হয়েছে।</p>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="relative islamic-pattern text-creamBg flex flex-col justify-between items-center px-4 pt-6 pb-16 overflow-hidden border-b-4 border-goldMain">
+        
+        <!-- Decorative Hanging Fanoos (Lanterns) SVG -->
+        <div class="w-full max-w-6xl mx-auto flex justify-between items-start pointer-events-none px-2 sm:px-8">
+            <div class="flex gap-4 sm:gap-8">
+                <div class="lantern-sway-1 flex flex-col items-center">
+                    <div class="w-0.5 h-12 sm:h-20 bg-gradient-to-b from-goldDark to-goldLight"></div>
+                    <svg class="w-10 h-16 sm:w-14 sm:h-24 text-goldMain drop-shadow-[0_0_12px_rgba(212,175,55,0.6)]" viewBox="0 0 64 100" fill="none">
+                        <path d="M32 2L22 16H42L32 2Z" fill="currentColor"/>
+                        <rect x="20" y="16" width="24" height="5" rx="2" fill="#fef08a"/>
+                        <path d="M18 21L12 45L20 75H44L52 45L46 21H18Z" fill="url(#lanternGlow1)" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M32 21V75M23 21L21 75M41 21L43 75" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M22 75L32 92L42 75H22Z" fill="currentColor"/>
+                        <defs>
+                            <radialGradient id="lanternGlow1" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+                                <stop offset="100%" stop-color="#d4af37" stop-opacity="0.25"/>
+                            </radialGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="lantern-sway-2 hidden sm:flex flex-col items-center">
+                    <div class="w-0.5 h-28 bg-gradient-to-b from-goldDark to-goldLight"></div>
+                    <svg class="w-10 h-16 text-goldLight drop-shadow-[0_0_10px_rgba(254,240,138,0.5)]" viewBox="0 0 64 100" fill="none">
+                        <path d="M32 4L24 16H40L32 4Z" fill="currentColor"/>
+                        <path d="M20 16L15 44L22 72H42L49 44L44 16H20Z" fill="#fef08a" fill-opacity="0.25" stroke="currentColor" stroke-width="2"/>
+                        <path d="M24 72L32 86L40 72H24Z" fill="currentColor"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Top Center Crescent & Star -->
+            <div class="mt-2 sm:mt-4 flex flex-col items-center animate-float">
+                <svg class="w-12 h-12 sm:w-16 sm:h-16 text-goldLight drop-shadow-[0_0_15px_rgba(254,240,138,0.6)]" viewBox="0 0 64 64" fill="currentColor">
+                    <path d="M36.5 8C23.5 8 13 18.5 13 31.5C13 44.5 23.5 55 36.5 55C42.8 55 48.5 52.5 52.7 48.5C49.9 49.6 46.8 50.2 43.5 50.2C29.7 50.2 18.5 39 18.5 25.2C18.5 18.2 21.4 11.9 26 7.4C29.2 7.8 32.8 8 36.5 8Z"/>
+                    <polygon points="46,16 48.2,21.5 54,22 49.6,25.8 51,31.5 46,28.4 41,31.5 42.4,25.8 38,22 43.8,21.5"/>
+                </svg>
+            </div>
+
+            <div class="flex gap-4 sm:gap-8">
+                <div class="lantern-sway-1 hidden sm:flex flex-col items-center">
+                    <div class="w-0.5 h-28 bg-gradient-to-b from-goldDark to-goldLight"></div>
+                    <svg class="w-10 h-16 text-goldLight drop-shadow-[0_0_10px_rgba(254,240,138,0.5)]" viewBox="0 0 64 100" fill="none">
+                        <path d="M32 4L24 16H40L32 4Z" fill="currentColor"/>
+                        <path d="M20 16L15 44L22 72H42L49 44L44 16H20Z" fill="#fef08a" fill-opacity="0.25" stroke="currentColor" stroke-width="2"/>
+                        <path d="M24 72L32 86L40 72H24Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="lantern-sway-2 flex flex-col items-center">
+                    <div class="w-0.5 h-12 sm:h-20 bg-gradient-to-b from-goldDark to-goldLight"></div>
+                    <svg class="w-10 h-16 sm:w-14 sm:h-24 text-goldMain drop-shadow-[0_0_12px_rgba(212,175,55,0.6)]" viewBox="0 0 64 100" fill="none">
+                        <path d="M32 2L22 16H42L32 2Z" fill="currentColor"/>
+                        <rect x="20" y="16" width="24" height="5" rx="2" fill="#fef08a"/>
+                        <path d="M18 21L12 45L20 75H44L52 45L46 21H18Z" fill="url(#lanternGlow2)" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M32 21V75M23 21L21 75M41 21L43 75" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M22 75L32 92L42 75H22Z" fill="currentColor"/>
+                        <defs>
+                            <radialGradient id="lanternGlow2" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+                                <stop offset="100%" stop-color="#d4af37" stop-opacity="0.25"/>
+                            </radialGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Hero Content -->
+        <div class="max-w-3xl mx-auto text-center z-10 py-6">
+            <p class="font-arabic text-3xl sm:text-5xl text-goldLight mb-2 tracking-wide drop-shadow">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+            </p>
+            <p class="text-xs sm:text-sm text-goldLight/85 tracking-wider mb-6">
+                পরম করুণাময় অসীম দয়ালু আল্লাহর নামে শুরু করছি
+            </p>
+
+            <!-- Decorative Divider -->
+            <div class="flex items-center justify-center gap-3 mb-5">
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-goldMain"></span>
+                <i class="fa-solid fa-star-and-crescent text-goldMain text-sm"></i>
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-goldMain"></span>
+            </div>
+
+            <!-- Invitation Badge -->
+            <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full border border-goldMain/60 bg-emeraldRich/85 backdrop-blur-sm text-goldLight text-sm sm:text-base font-medium mb-5 shadow-lg">
+                <i class="fa-solid fa-sparkles text-xs"></i>
+                <span>জলসা, পাগড়ি প্রদান ও প্রীতিভোজের দাওয়াতনামা</span>
+                <i class="fa-solid fa-sparkles text-xs"></i>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="font-serifBn text-2xl sm:text-4xl md:text-5xl font-bold leading-snug text-white mb-4">
+                পবিত্র কুরআন শরীফ খতম ও <br class="hidden sm:inline">
+                <span class="gold-shimmer">পাগড়ি প্রদান অনুষ্ঠান (দস্তারবন্দী)</span>
+            </h1>
+
+            <!-- Honoree Name Card -->
+            <div class="my-7 relative inline-block">
+                <div class="absolute -inset-1 bg-gradient-to-r from-goldDark via-goldLight to-goldDark rounded-2xl blur opacity-40"></div>
+                <div class="relative bg-emeraldRich/90 border-2 border-goldMain px-8 sm:px-14 py-5 rounded-2xl shadow-2xl">
+                    <p class="text-xs sm:text-sm text-goldLight/90 mb-1">আল্লাহর অশেষ রহমতে কুরআন শরীফের সবক সমাপ্তকারী</p>
+                    <h2 class="font-calligraphy text-3xl sm:text-5xl md:text-6xl text-goldLight pt-1 drop-shadow-md">
+                        আনওয়ার আলি পিয়াদা
+                    </h2>
+                </div>
+            </div>
+
+            <!-- Two Key Event Dates Pills -->
+            <div class="flex flex-wrap justify-center items-center gap-3 sm:gap-5 mt-3 text-xs sm:text-base font-medium text-creamBg">
+                <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2.5 rounded-xl border border-goldMain/40 shadow">
+                    <i class="fa-solid fa-mosque text-goldLight"></i>
+                    <span>জলসা ও পাগড়ি প্রদান: <strong class="text-goldLight">২২শে ডিসেম্বর, ২০২৬</strong></span>
+                </div>
+                <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2.5 rounded-xl border border-goldMain/40 shadow">
+                    <i class="fa-solid fa-utensils text-goldLight"></i>
+                    <span>প্রীতিভোজ (খাওয়ানো): <strong class="text-goldLight">২৪শে ডিসেম্বর, ২০২৬ (দুপুর)</strong></span>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="mt-8 flex flex-wrap justify-center gap-3 sm:gap-4">
+                <a href="#invitation-details" class="px-6 py-3 rounded-full bg-gradient-to-r from-goldDark via-goldMain to-goldDark text-emeraldDeep font-bold shadow-lg hover:shadow-goldMain/40 transform hover:-translate-y-0.5 transition duration-300 flex items-center gap-2 text-sm sm:text-base">
+                    <span>দাওয়াতনামা দেখুন</span>
+                    <i class="fa-solid fa-arrow-down text-xs"></i>
+                </a>
+                <a href="#media-gallery" class="px-6 py-3 rounded-full bg-emeraldRich border border-goldMain text-goldLight font-semibold hover:bg-emeraldMid transition duration-300 flex items-center gap-2 shadow-lg text-sm sm:text-base">
+                    <i class="fa-solid fa-photo-film"></i>
+                    <span>ছবি ও ভিডিও গ্যালারি</span>
+                </a>
+                <a href="#dua-wall" class="px-6 py-3 rounded-full bg-emeraldRich border border-goldMain text-goldLight font-semibold hover:bg-emeraldMid transition duration-300 flex items-center gap-2 shadow-lg text-sm sm:text-base">
+                    <i class="fa-solid fa-hands-praying"></i>
+                    <span>দোয়া লিখুন</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Arch Wave SVG -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none pointer-events-none">
+            <svg class="relative block w-full h-8 sm:h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,120 L1200,120 L1200,0 C900,100 300,100 0,0 Z" fill="#fdfbf7"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main id="invitation-details" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-16">
+
+        <!-- SECTION 1: FORMAL INVITATION LETTER -->
+        <section class="reveal bg-white rounded-3xl p-6 sm:p-12 ornate-border relative overflow-hidden text-center">
+            <div class="absolute top-3 left-3 w-10 h-10 border-t-2 border-l-2 border-goldMain rounded-tl-xl opacity-70"></div>
+            <div class="absolute top-3 right-3 w-10 h-10 border-t-2 border-r-2 border-goldMain rounded-tr-xl opacity-70"></div>
+            <div class="absolute bottom-3 left-3 w-10 h-10 border-b-2 border-l-2 border-goldMain rounded-bl-xl opacity-70"></div>
+            <div class="absolute bottom-3 right-3 w-10 h-10 border-b-2 border-r-2 border-goldMain rounded-br-xl opacity-70"></div>
+
+            <!-- Hadith Quote -->
+            <div class="max-w-2xl mx-auto mb-8 bg-creamCard p-5 rounded-2xl border border-goldMain/30">
+                <p class="font-arabic text-2xl sm:text-3xl text-emeraldRich mb-2">
+                    خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ
+                </p>
+                <p class="text-sm sm:text-base text-emeraldDeep/90 italic font-serifBn">
+                    “তোমাদের মধ্যে সর্বোত্তম সেই ব্যক্তি, যে নিজে পবিত্র কুরআন শিক্ষা করে এবং অপরকে শিক্ষা দেয়।” — (সহীহ বুখারী)
+                </p>
+            </div>
+
+            <div class="max-w-3xl mx-auto rounded-2xl border border-goldMain/50 bg-gradient-to-br from-creamCard to-white p-5 sm:p-8 text-left shadow-inner">
+                <div class="text-center mb-5">
+                    <p class="font-serifBn text-xl sm:text-2xl font-bold text-emeraldRich leading-relaxed">
+                        আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহু
+                    </p>
+                    <div class="w-20 h-1 bg-goldMain rounded-full mx-auto mt-3"></div>
+                </div>
+
+                <div class="mb-5 rounded-xl bg-emeraldDeep/5 border border-goldMain/30 px-4 py-3 text-center">
+                    <p class="text-xs text-goldDark font-semibold mb-1">সশ্রদ্ধ আমন্ত্রণ</p>
+                    <p id="inviteRecipient" class="font-serifBn text-xl sm:text-2xl font-bold text-emeraldDeep">সম্মানিত সুধী</p>
+                </div>
+
+                <div class="text-base sm:text-lg text-gray-700 leading-[1.95] space-y-4">
+                    <p>মহান আল্লাহ তায়ালার অশেষ মেহেরবানি ও দয়ায় আমাদের অত্যন্ত আদরের <strong class="text-emeraldRich font-bold text-xl">আনওয়ার আলি পিয়াদা</strong> পবিত্র কালামে পাক (কুরআন শরীফ)-এর সবক সফলভাবে সমাপ্ত করেছে। আলহামদুলিল্লাহ!</p>
+                    <p>এই বরকতময় মুহূর্ত উপলক্ষে আগামী <strong class="text-emeraldRich">২২শে ডিসেম্বর ২০২৬ (মঙ্গলবার)</strong> পবিত্র <strong class="text-goldDark font-semibold">ওয়াজ মাহফিল (জলসা) ও পাগড়ি প্রদান অনুষ্ঠান (দস্তারবন্দী)</strong> এবং আগামী <strong class="text-emeraldRich">২৪শে ডিসেম্বর ২০২৬ (বৃহস্পতিবার) দুপুরবেলা</strong> এক <strong class="text-goldDark font-semibold">প্রীতিভোজের (খাওয়ানো)</strong> আয়োজন করা হয়েছে।</p>
+                    <p class="font-semibold text-emeraldRich">উক্ত উভয় অনুষ্ঠানে আপনার/আপনাদের সবান্ধব উপস্থিতি ও আন্তরিক দোয়া আমাদের একান্ত কাম্য।</p>
+                </div>
+
+                <div class="mt-7 pt-5 border-t border-goldMain/40 flex justify-end">
+                    <div class="text-right min-w-36">
+                        <p class="text-sm text-gray-500">ইতি,</p>
+                        <p id="inviteSender" class="font-serifBn text-lg sm:text-xl font-bold text-emeraldDeep mt-1">পিয়াদা পরিবার ও আত্মীয়স্বজনবর্গ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: PORTRAIT FRAME (anwar.png) & COUNTDOWN -->
+        <section class="reveal grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-emeraldDeep text-creamBg rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-goldMain relative overflow-hidden">
+            <div class="absolute -right-20 -bottom-20 w-72 h-72 bg-goldMain/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Left Column: Islamic Arch Photo Frame loading anwar.png -->
+            <div class="lg:col-span-5 flex flex-col items-center">
+                <div class="relative p-2.5 bg-gradient-to-b from-goldLight via-goldMain to-goldDark islamic-arch shadow-2xl w-64 sm:w-72">
+                    <div class="bg-emeraldRich islamic-arch overflow-hidden aspect-[3/4] relative flex flex-col items-center justify-center border-2 border-emeraldDeep">
+                        
+                        <!-- Main Portrait Image (Loads anwar.png automatically) -->
+                        <img id="honoreePhoto" 
+                             src="anwar.png" 
+                             onerror="handlePortraitFallback(this)"
+                             alt="আনওয়ার আলি পিয়াদা" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+
+                        <!-- Clean Bengali & SVG Fallback (Shown only if anwar.png is not yet in folder) -->
+                        <div id="portraitFallbackBox" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-emeraldRich to-emeraldDeep">
+                            <div class="w-20 h-20 rounded-full bg-goldMain/20 border-2 border-goldMain flex items-center justify-center text-goldLight mb-3 shadow-lg">
+                                <i class="fa-solid fa-book-quran text-3xl"></i>
+                            </div>
+                            <p class="font-serifBn text-lg font-bold text-goldLight leading-snug">
+                                আনওয়ার আলি পিয়াদা
+                            </p>
+                            <p class="text-xs text-creamBg/85 mt-1">
+                                (ছবি যুক্ত করুন: <code class="text-goldLight font-mono">anwar.png</code>)
+                            </p>
+                            <p class="text-[11px] text-creamBg/65 mt-2">
+                                নিচের বাটনে ক্লিক করে এখনই ছবি সিলেক্ট করতে পারেন
+                            </p>
+                        </div>
+                        
+                        <!-- Bottom Name Overlay -->
+                        <div class="absolute bottom-3 inset-x-3 bg-emeraldDeep/90 backdrop-blur-md border border-goldMain/70 rounded-xl py-2 px-3 text-center shadow-lg">
+                            <p class="font-bold text-goldLight text-sm sm:text-base">আনওয়ার আলি পিয়াদা</p>
+                            <p class="text-[11px] text-creamBg/85">কুরআন শরীফ খতম ও দস্তারবন্দী</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Local Photo Preview Selector -->
+                <div class="mt-4 text-center">
+                    <label for="photoUploadInput" class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-goldMain/20 hover:bg-goldMain/35 border border-goldMain text-goldLight text-xs sm:text-sm font-medium transition shadow">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>ছবি পরিবর্তন / প্রিভিউ করুন</span>
+                    </label>
+                    <input type="file" id="photoUploadInput" accept="image/*" class="hidden" onchange="previewHonoreePhoto(event)">
+                    <p class="text-[11px] text-creamBg/65 mt-1.5">ফোল্ডারে <strong>anwar.png</strong> রাখলে স্বয়ংক্রিয়ভাবে দেখাবে</p>
+                </div>
+            </div>
+
+            <!-- Right Column: Live Countdown & Two-Day Schedule -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-goldMain/20 text-goldLight text-xs font-semibold tracking-wider">
+                    <i class="fa-solid fa-hourglass-half"></i>
+                    <span id="countdownStageLabel">জলসা ও পাগড়ি প্রদানের কাউন্টডাউন (২২.১২.২০২৬)</span>
+                </div>
+
+                <h3 class="font-serifBn text-2xl sm:text-4xl font-bold text-white leading-tight">
+                    শুভ মুহূর্তের অপেক্ষায় <span class="text-goldLight">আর মাত্র বাকি...</span>
+                </h3>
+
+                <!-- Live Countdown Grid -->
+                <div id="countdownGrid" class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto lg:mx-0">
+                    <div class="bg-emeraldRich/90 border border-goldMain/50 rounded-2xl p-3 sm:p-4 text-center shadow-inner">
+                        <span id="cd-days" class="block text-2xl sm:text-4xl font-bold text-goldLight">০০</span>
+                        <span class="text-xs text-creamBg/80 mt-1 block">দিন</span>
+                    </div>
+                    <div class="bg-emeraldRich/90 border border-goldMain/50 rounded-2xl p-3 sm:p-4 text-center shadow-inner">
+                        <span id="cd-hours" class="block text-2xl sm:text-4xl font-bold text-goldLight">০০</span>
+                        <span class="text-xs text-creamBg/80 mt-1 block">ঘণ্টা</span>
+                    </div>
+                    <div class="bg-emeraldRich/90 border border-goldMain/50 rounded-2xl p-3 sm:p-4 text-center shadow-inner">
+                        <span id="cd-minutes" class="block text-2xl sm:text-4xl font-bold text-goldLight">০০</span>
+                        <span class="text-xs text-creamBg/80 mt-1 block">মিনিট</span>
+                    </div>
+                    <div class="bg-emeraldRich/90 border border-goldMain/50 rounded-2xl p-3 sm:p-4 text-center shadow-inner">
+                        <span id="cd-seconds" class="block text-2xl sm:text-4xl font-bold text-goldLight">০০</span>
+                        <span class="text-xs text-creamBg/80 mt-1 block">সেকেন্ড</span>
+                    </div>
+                </div>
+
+                <!-- Two Event Days Summary Boxes -->
+                <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                    <div class="bg-white/10 border border-goldMain/40 rounded-2xl p-4 hover:bg-white/15 transition">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-goldMain text-emeraldDeep">১ম পর্ব — জলসা</span>
+                            <span class="text-xs text-goldLight font-semibold">২২.১২.২০২৬</span>
+                        </div>
+                        <h4 class="font-serifBn text-lg font-bold text-white mt-2">ওয়াজ মাহফিল ও পাগড়ি প্রদান</h4>
+                        <p class="text-xs text-creamBg/85 mt-1 leading-relaxed">
+                            ২২শে ডিসেম্বর ২০২৬ (মঙ্গলবার) — পবিত্র কুরআন শরীফ খতম, ওয়াজ মাহফিল ও আনওয়ার আলি পিয়াদা-এর পাগড়ি প্রদান।
+                        </p>
+                    </div>
+
+                    <div class="bg-white/10 border border-goldMain/40 rounded-2xl p-4 hover:bg-white/15 transition">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-goldLight text-emeraldDeep">২য় পর্ব — দাওয়াত</span>
+                            <span class="text-xs text-goldLight font-semibold">২৪.১২.২০২৬</span>
+                        </div>
+                        <h4 class="font-serifBn text-lg font-bold text-white mt-2">প্রীতিভোজ (দুপুরের খাওয়ানো)</h4>
+                        <p class="text-xs text-creamBg/85 mt-1 leading-relaxed">
+                            ২৪শে ডিসেম্বর ২০২৬ (বৃহস্পতিবার) দুপুর ১২:০০ ঘটিকা হতে — সকল আত্মীয়-স্বজন ও শুভাকাঙ্ক্ষীদের জন্য দুপুরের দাওয়াত।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: DETAILED SCHEDULE & VENUE CARDS -->
+        <section class="reveal">
+            <div class="text-center mb-10">
+                <span class="text-goldDark font-semibold text-sm tracking-widest uppercase">অনুষ্ঠানসূচি ও স্থান</span>
+                <h3 class="font-serifBn text-2xl sm:text-4xl font-bold text-emeraldDeep mt-1">কবে এবং কোথায় আসবেন</h3>
+                <div class="w-24 h-1 bg-goldMain mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Jalsa Date -->
+                <div class="bg-white rounded-3xl p-7 ornate-border text-center hover:-translate-y-1.5 transition duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-emeraldDeep text-goldLight flex items-center justify-center mx-auto mb-4 text-2xl shadow-lg">
+                        <i class="fa-solid fa-kaaba"></i>
+                    </div>
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-emeraldRich/10 text-emeraldRich">১ম দিন: জলসা ও দস্তারবন্দী</span>
+                    <h4 class="font-serifBn text-xl font-bold text-emeraldRich mt-3 mb-1">২২শে ডিসেম্বর, ২০২৬</h4>
+                    <p class="text-sm font-semibold text-goldDark">মঙ্গলবার (22.12.2026)</p>
+                    <p class="text-xs text-gray-600 mt-2">পবিত্র কুরআন খতম, ওয়াজ মাহফিল ও পাগড়ি প্রদান অনুষ্ঠান</p>
+                </div>
+
+                <!-- Card 2: Feast Date -->
+                <div class="bg-white rounded-3xl p-7 ornate-border text-center hover:-translate-y-1.5 transition duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-emeraldDeep text-goldLight flex items-center justify-center mx-auto mb-4 text-2xl shadow-lg">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-goldMain/25 text-emeraldDeep">২য় দিন: প্রীতিভোজ (খাওয়ানো)</span>
+                    <h4 class="font-serifBn text-xl font-bold text-emeraldRich mt-3 mb-1">২৪শে ডিসেম্বর, ২০২৬</h4>
+                    <p class="text-sm font-semibold text-goldDark">বৃহস্পতিবার, দুপুর ১২:০০ ঘটিকা</p>
+                    <p class="text-xs text-gray-600 mt-2">সকল আমন্ত্রিত অতিথিদের জন্য দুপুরের বিশেষ আপ্যায়ন</p>
+                </div>
+
+                <!-- Card 3: Venue -->
+                <div class="bg-white rounded-3xl p-7 ornate-border text-center hover:-translate-y-1.5 transition duration-300">
+                    <div class="w-16 h-16 rounded-2xl bg-emeraldDeep text-goldLight flex items-center justify-center mx-auto mb-4 text-2xl shadow-lg">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-emeraldRich/10 text-emeraldRich">অনুষ্ঠানের ঠিকানা</span>
+                    <h4 contenteditable="true" title="ক্লিক করে ঠিকানা পরিবর্তন করতে পারবেন" class="font-serifBn text-xl font-bold text-emeraldRich mt-3 mb-1 outline-none focus:bg-creamCard rounded px-1">
+                        আমাদের নিজ বাসভবন প্রাঙ্গণ
+                    </h4>
+                    <p contenteditable="true" class="text-xs text-gray-600 mt-2 outline-none focus:bg-creamCard rounded px-1">
+                        (ঠিকানা এডিট করতে এখানে ক্লিক করুন)
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FIREBASE REALTIME PHOTO & VIDEO LINK GALLERY -->
+        <section id="media-gallery" class="reveal bg-white rounded-3xl p-6 sm:p-10 ornate-border">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-flex items-center gap-1.5 text-goldDark font-semibold text-sm">
+                </span>
+                <h3 class="font-serifBn text-2xl sm:text-4xl font-bold text-emeraldDeep mt-1">
+                    অনুষ্ঠানের ছবি ও ভিডিও গ্যালারি
+                </h3>
+            </div>
+
+            <!-- Gallery upload form toggle -->
+            <div class="text-center mb-6">
+                <button type="button" id="toggleMediaFormBtn" onclick="toggleMediaForm()"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-emeraldDeep text-goldLight font-bold shadow-lg hover:bg-emeraldRich transition">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    ছবি বা ভিডিও যোগ করুন
+                </button>
+            </div>
+
+            <!-- Add Media Link Form -->
+            <form id="mediaForm" style="display:none" onsubmit="handleMediaSubmit(event)" class="bg-creamCard border border-goldMain/40 rounded-2xl p-5 sm:p-6 mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+                    <div class="md:col-span-3">
+                        <label class="block text-xs font-bold text-emeraldDeep mb-1">মিডিয়ার ধরন *</label>
+                        <select id="mediaType" class="w-full px-3.5 py-2.5 rounded-xl border border-goldMain/50 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm">
+                            <option value="image">ছবি লিংক (Image URL)</option>
+                            <option value="video">ভিডিও লিংক (YouTube / MP4)</option>
+                        </select>
+                    </div>
+
+                    <div class="md:col-span-4">
+                        <label class="block text-xs font-bold text-emeraldDeep mb-1">শিরোনাম / ক্যাপশন *</label>
+                        <input type="text" id="mediaTitle" required placeholder="যেমন: পাগড়ি প্রদানের মুহূর্ত" 
+                               class="w-full px-3.5 py-2.5 rounded-xl border border-goldMain/50 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm">
+                    </div>
+
+                    <div class="md:col-span-5">
+                        <label class="block text-xs font-bold text-emeraldDeep mb-1">ছবি বা ভিডিওর লিংক (URL) *</label>
+                        <input type="url" id="mediaUrl" required placeholder="https://example.com/photo.jpg বা YouTube লিংক" 
+                               class="w-full px-3.5 py-2.5 rounded-xl border border-goldMain/50 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm">
+                    </div>
+                </div>
+
+                <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+                    <span class="text-xs text-gray-600">
+                        <i class="fa-solid fa-bell text-goldDark"></i> লিংক আপলোড করলে ওয়েবসাইট ভিজিটরদের কাছে নোটিফিকেশন যাবে।
+                    </span>
+                    <button type="submit" id="mediaSubmitBtn" class="px-6 py-2.5 rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-goldLight font-bold text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <span>ছবি / ভিডিও লিংক আপলোড করুন</span>
+                    </button>
+                </div>
+            </form>
+
+            <!-- Gallery Grid Container -->
+            <div id="mediaGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Default Featured Card for anwar.png -->
+                <div class="bg-creamBg rounded-2xl overflow-hidden border border-goldMain/40 shadow-md flex flex-col">
+                    <div class="aspect-[4/3] bg-emeraldDeep relative overflow-hidden">
+                        <img src="anwar.png" 
+                             onerror="this.src='https://placehold.co/600x450/064e3b/fef08a?text=Anwar+Ali+Piyada'" 
+                             alt="আনওয়ার আলি পিয়াদা" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-2.5 left-2.5 bg-emeraldDeep/85 text-goldLight text-[11px] font-bold px-2.5 py-1 rounded-full border border-goldMain/50">
+                            <i class="fa-solid fa-image mr-1"></i> মূল ছবি
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-emeraldDeep text-base">আনওয়ার আলি পিয়াদা</h4>
+                        <p class="text-xs text-gray-600 mt-1">পবিত্র কুরআন শরীফ খতম ও পাগড়ি প্রদান অনুষ্ঠান</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: FIREBASE REALTIME DUA & BLESSINGS WALL -->
+        <section id="dua-wall" class="reveal bg-white rounded-3xl p-6 sm:p-10 ornate-border">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Dua Submission Form -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="inline-flex items-center gap-2 text-goldDark font-semibold text-sm">
+                        <i class="fa-solid fa-hands-praying"></i>
+                        <span>দোয়া ও উপস্থিতি নিশ্চিতকরণ</span>
+                    </div>
+                    <h3 class="font-serifBn text-2xl sm:text-3xl font-bold text-emeraldDeep">
+                        আনওয়ার আলি পিয়াদা-এর জন্য দোয়া লিখুন
+                    </h3>
+                    <p class="text-sm text-gray-600">
+                        আপনার মূল্যবান দোয়া ও শুভেচ্ছা বার্তা লিখুন। আপনার বার্তাটি সবার জন্য এখানে প্রদর্শিত হবে।
+                    </p>
+
+                    <form id="duaForm" onsubmit="handleDuaSubmit(event)" class="space-y-4 pt-2">
+                        <div>
+                            <label class="block text-sm font-semibold text-emeraldDeep mb-1">আপনার নাম *</label>
+                            <input type="text" id="guestName" required placeholder="যেমন: দেলোয়ার হোসেন পিয়াদা বা দিলবার হোসেন পিয়াদা" 
+                                   class="w-full px-4 py-2.5 rounded-xl border border-goldMain/50 bg-creamBg focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-emeraldDeep mb-1">উপস্থিতি</label>
+                            <select id="guestAttendance" class="w-full px-4 py-2.5 rounded-xl border border-goldMain/50 bg-creamBg focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm">
+                                <option value="২২ ও ২৪ ডিসেম্বর উভয় দিন থাকব">২২ ও ২৪ ডিসেম্বর উভয় দিন থাকব</option>
+                                <option value="২৪ ডিসেম্বর দুপুরের দাওয়াতে থাকব">২৪ ডিসেম্বর দুপুরের দাওয়াতে থাকব</option>
+                                <option value="২২ ডিসেম্বর জলসায় উপস্থিত থাকব">২২ ডিসেম্বর জলসায় উপস্থিত থাকব</option>
+                                <option value="দূর থেকে আন্তরিক দোয়া রইল">দূর থেকে আন্তরিক দোয়া রইল</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-emeraldDeep mb-1">আপনার দোয়া / শুভেচ্ছা বার্তা *</label>
+                            <textarea id="guestMessage" rows="3" required placeholder="মাশাআল্লাহ! আল্লাহ তায়ালা আনওয়ার আলি পিয়াদাকে দ্বীনের খাদেম হিসেবে কবুল করুন..." 
+                                      class="w-full px-4 py-2.5 rounded-xl border border-goldMain/50 bg-creamBg focus:outline-none focus:ring-2 focus:ring-emeraldMid text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" id="duaSubmitBtn" class="w-full py-3 rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-goldLight font-bold shadow-lg transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>দোয়া ও বার্তা পাঠান</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Live Dua Wall Display -->
+                <div class="lg:col-span-7 bg-creamCard rounded-2xl p-5 sm:p-6 border border-goldMain/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-goldMain/30 pb-3 mb-4">
+                            <h4 class="font-serifBn text-lg font-bold text-emeraldRich flex items-center gap-2">
+                                <i class="fa-solid fa-comments text-goldDark"></i>
+                                <span>শুভাকাঙ্ক্ষীদের দোয়া ও বার্তা</span>
+                            </h4>
+                            <span id="duaCountBadge" class="text-xs bg-emeraldDeep text-goldLight px-3 py-1 rounded-full font-semibold">লাইভ দোয়া ওয়াল</span>
+                        </div>
+
+                        <div id="duaList" class="space-y-3 max-h-96 overflow-y-auto pr-1">
+                            <!-- Default Sample Blessings (Also merged with Firebase data) -->
+                            <div class="bg-white p-4 rounded-xl border border-goldMain/25 shadow-sm">
+                                <div class="flex justify-between items-center mb-1 gap-2">
+                                    <span class="font-bold text-emeraldDeep text-sm">মাওলানা আব্দুর রহমান</span>
+                                    <span class="text-[11px] bg-emeraldRich/10 text-emeraldRich px-2.5 py-0.5 rounded-full font-medium">২২ ও ২৪ ডিসেম্বর উভয় দিন থাকব</span>
+                                </div>
+                                <p class="text-sm text-gray-700">মাশাআল্লাহ, অত্যন্ত আনন্দের সংবাদ! আল্লাহ তায়ালা আনওয়ার আলি পিয়াদাকে কুরআনের নূরে আলোকিত করুন এবং উভয় জাহানে কামিয়াবি দান করুন। আমিন।</p>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-xl border border-goldMain/25 shadow-sm">
+                                <div class="flex justify-between items-center mb-1 gap-2">
+                                    <span class="font-bold text-emeraldDeep text-sm">হাজী মোহাম্মদ ইউসুফ</span>
+                                    <span class="text-[11px] bg-emeraldRich/10 text-emeraldRich px-2.5 py-0.5 rounded-full font-medium">২৪ ডিসেম্বর দুপুরের দাওয়াতে থাকব</span>
+                                </div>
+                                <p class="text-sm text-gray-700">আলহামদুলিল্লাহ! পিয়াদা পরিবারের জন্য অনেক অনেক মুবারকবাদ। মহান আল্লাহ এই কুরআন খতম ও জলসা কবুল করুন।</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Share Invitation Box -->
+                    <div class="mt-5 pt-4 border-t border-goldMain/30 flex flex-wrap items-center justify-between gap-3">
+                        <span class="text-xs sm:text-sm font-medium text-emeraldDeep">দাওয়াতনামাটি অন্যদের সাথে শেয়ার করুন:</span>
+                        <button onclick="copyInvitationText()" class="px-4 py-2 rounded-xl bg-goldMain/20 hover:bg-goldMain/30 text-emeraldDeep border border-goldMain text-xs sm:text-sm font-bold transition flex items-center gap-2">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>দাওয়াতের মেসেজ কপি করুন</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="islamic-pattern text-creamBg py-10 px-4 text-center border-t-4 border-goldMain">
+        <div class="max-w-2xl mx-auto space-y-3">
+            <p class="font-arabic text-2xl text-goldLight">جَزَاكَ اللَّهُ خَيْرًا</p>
+            <p class="font-serifBn text-lg font-semibold text-white">
+                আপনার আগমনের প্রতীক্ষায় — আনওয়ার আলি পিয়াদা ও পরিবার
+            </p>
+            <p class="text-xs sm:text-sm text-creamBg/80">
+                জলসা ও পাগড়ি প্রদান: ২২.১২.২০২৬ | দুপুরের দাওয়াত (খাওয়ানো): ২৪.১২.২০২৬
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT: FIREBASE SETUP, NOTIFICATIONS, GALLERY & DUA WALL -->
+    <script>
+        // ==========================================
+        // 1. FIREBASE CONFIGURATION & INITIALIZATION
+        // ==========================================
+        const firebaseConfig = {
+            apiKey: "AIzaSyAQZoHnePfLvjp3VugBPQm_qJDdZXKj2xs",
+            authDomain: "dawat-bee7b.firebaseapp.com",
+            projectId: "dawat-bee7b",
+            storageBucket: "dawat-bee7b.firebasestorage.app",
+            messagingSenderId: "1048031665692",
+            appId: "1:1048031665692:web:1f76d1ab1c134912d4c9d9",
+            measurementId: "G-9QWCZYK5QW"
+        };
+
+        let db = null;
+        let messaging = null;
+        let isFirebaseReady = false;
+        let initialMediaLoaded = false;
+
+
+        try {
+            if (!firebase.apps.length) {
+                firebase.initializeApp(firebaseConfig);
+            }
+            db = firebase.firestore();
+            isFirebaseReady = true;
+            
+
+            // Initialize Firebase Messaging if supported by browser
+            if (firebase.messaging && firebase.messaging.isSupported()) {
+                messaging = firebase.messaging();
+            }
+        } catch (err) {
+            console.error('Firebase init error:', err);
+            
+        }
+
+        // ==========================================
+        // 2. BROWSER NOTIFICATION SYSTEM
+        // ==========================================
+        function updateNotificationUI() {
+            const btnText = document.getElementById('notifBtnText');
+            const bellIcon = document.getElementById('notifBellIcon');
+            const banner = document.getElementById('notifBanner');
+
+            if (!('Notification' in window)) {
+                btnText.innerText = 'নোটিফিকেশন সমর্থিত নয়';
+                bellIcon.classList.remove('animate-bounce');
+                return;
+            }
+
+            if (Notification.permission === 'granted') {
+                btnText.innerText = 'নোটিফিকেশন চালু আছে';
+                bellIcon.classList.remove('animate-bounce');
+                bellIcon.className = 'fa-solid fa-bell text-emerald-300';
+                if (banner) banner.classList.add('hidden');
+            } else if (Notification.permission === 'denied') {
+                btnText.innerText = 'নোটিফিকেশন ব্লক করা';
+                bellIcon.classList.remove('animate-bounce');
+                if (banner) banner.classList.add('hidden');
+            } else {
+                btnText.innerText = 'নোটিফিকেশন চালু করুন';
+                if (banner) banner.classList.remove('hidden');
+            }
+        }
+
+        async function requestNotificationPermission(userInitiated = false) {
+            if (!('Notification' in window)) {
+                if (userInitiated) showToast('দুঃখিত', 'আপনার ব্রাউজার নোটিফিকেশন সমর্থন করে না।');
+                return;
+            }
+
+            try {
+                const permission = await Notification.requestPermission();
+                updateNotificationUI();
+
+                if (permission === 'granted') {
+                    showToast('আলহামদুলিল্লাহ!', 'নোটিফিকেশন চালু হয়েছে! নতুন ছবি বা ভিডিও আপলোড হলেই আপনি জানতে পারবেন।');
+                    sendBrowserNotification(
+                        'দাওয়াতনামা নোটিফিকেশন চালু হয়েছে',
+                        'আনওয়ার আলি পিয়াদা-এর কুরআন খতম ও পাগড়ি প্রদান অনুষ্ঠানের নতুন ছবি ও ভিডিও আপলোড হলে এখানে জানানো হবে।'
+                    );
+                } else if (permission === 'denied' && userInitiated) {
+                    showToast('অনুমতি পাওয়া যায়নি', 'ব্রাউজার সেটিংস থেকে নোটিফিকেশন অনুমতি চালু করতে পারেন।');
+                }
+            } catch (error) {
+                console.warn('Notification permission request failed:', error);
+            }
+        }
+
+        function dismissNotifBanner() {
+            document.getElementById('notifBanner').classList.add('hidden');
+        }
+
+        function sendBrowserNotification(title, body) {
+            if ('Notification' in window && Notification.permission === 'granted') {
+                try {
+                    const notif = new Notification(title, {
+                        body: body,
+                        icon: 'anwar.png'
+                    });
+                    notif.onclick = function() {
+                        window.focus();
+                        document.getElementById('media-gallery').scrollIntoView({ behavior: 'smooth' });
+                        notif.close();
+                    };
+                } catch (e) {
+                    console.warn('Notification display error:', e);
+                }
+            }
+        }
+
+        // ==========================================
+        // 3. REALTIME MEDIA GALLERY (IMAGE & VIDEO)
+        // ==========================================
+        function extractYouTubeEmbedUrl(url) {
+            const regExp = /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?|shorts)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/i;
+            const match = url.match(regExp);
+            return match && match[1] ? `https://www.youtube.com/embed/${match[1]}` : null;
+        }
+
+        function renderMediaCard(item) {
+            const card = document.createElement('div');
+            card.className = 'bg-creamBg rounded-2xl overflow-hidden border border-goldMain/45 shadow-md flex flex-col transition hover:-translate-y-1';
+
+            const mediaWrapper = document.createElement('div');
+            mediaWrapper.className = 'aspect-[4/3] bg-emeraldDeep relative overflow-hidden flex items-center justify-center';
+
+            if (item.type === 'video') {
+                const ytEmbed = extractYouTubeEmbedUrl(item.url);
+                if (ytEmbed) {
+                    const iframe = document.createElement('iframe');
+                    iframe.src = ytEmbed;
+                    iframe.className = 'w-full h-full border-0';
+                    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                    iframe.allowFullscreen = true;
+                    mediaWrapper.appendChild(iframe);
+                } else {
+                    const video = document.createElement('video');
+                    video.src = item.url;
+                    video.controls = true;
+                    video.className = 'w-full h-full object-cover';
+                    mediaWrapper.appendChild(video);
+                }
+            } else {
+                const img = document.createElement('img');
+                img.src = item.url;
+                img.alt = item.title || 'অনুষ্ঠানের ছবি';
+                img.className = 'w-full h-full object-cover transition-transform duration-500 hover:scale-105';
+                img.onerror = function() {
+                    this.src = 'https://placehold.co/600x450/064e3b/fef08a?text=Image+Preview';
+                };
+                mediaWrapper.appendChild(img);
+            }
+
+            const badge = document.createElement('span');
+            badge.className = 'absolute top-2.5 left-2.5 bg-emeraldDeep/85 text-goldLight text-[11px] font-bold px-2.5 py-1 rounded-full border border-goldMain/50 pointer-events-none';
+            badge.innerHTML = item.type === 'video'
+                ? '<i class="fa-solid fa-video mr-1"></i> ভিডিও'
+                : '<i class="fa-solid fa-image mr-1"></i> ছবি';
+            mediaWrapper.appendChild(badge);
+
+            const body = document.createElement('div');
+            body.className = 'p-4 flex-1 flex flex-col justify-between';
+
+            const titleEl = document.createElement('h4');
+            titleEl.className = 'font-bold text-emeraldDeep text-base';
+            titleEl.textContent = item.title || 'আনওয়ার আলি পিয়াদা - অনুষ্ঠান';
+
+            const timeEl = document.createElement('p');
+            timeEl.className = 'text-[11px] text-gray-500 mt-1.5 flex items-center gap-1';
+            timeEl.innerHTML = `<i class="fa-regular fa-clock"></i> <span>${item.timeLabel || 'সদ্য আপলোডকৃত'}</span>`;
+
+            body.appendChild(titleEl);
+            body.appendChild(timeEl);
+
+            card.appendChild(mediaWrapper);
+            card.appendChild(body);
+            return card;
+        }
+
+        function renderAllMedia(items) {
+            const grid = document.getElementById('mediaGalleryGrid');
+            grid.innerHTML = '';
+
+            // Always keep main anwar.png card first
+            grid.appendChild(renderMediaCard({
+                type: 'image',
+                title: 'আনওয়ার আলি পিয়াদা',
+                url: 'anwar.png',
+                timeLabel: 'পবিত্র কুরআন শরীফ খতম ও দস্তারবন্দী'
+            }));
+
+            items.forEach(item => {
+                grid.appendChild(renderMediaCard(item));
+            });
+        }
+
+        function getLocalMedia() {
+            try {
+                return JSON.parse(localStorage.getItem('anwar_media_gallery') || '[]');
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveLocalMedia(item) {
+            const list = getLocalMedia();
+            list.unshift(item);
+            localStorage.setItem('anwar_media_gallery', JSON.stringify(list));
+            renderAllMedia(list);
+        }
+
+        async function handleMediaSubmit(e) {
+            e.preventDefault();
+            const type = document.getElementById('mediaType').value;
+            const title = document.getElementById('mediaTitle').value.trim();
+            const url = document.getElementById('mediaUrl').value.trim();
+            const btn = document.getElementById('mediaSubmitBtn');
+
+            if (!title || !url) return;
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>আপলোড হচ্ছে...</span>';
+
+            const nowText = new Date().toLocaleDateString('bn-BD', { day: 'numeric', month: 'long', year: 'numeric' });
+            const mediaPayload = {
+                type: type,
+                title: title,
+                url: url,
+                timeLabel: nowText,
+                createdAt: Date.now()
+            };
+
+            let savedToCloud = false;
+            if (isFirebaseReady && db) {
+                try {
+                    await db.collection('media_gallery').add({
+                        ...mediaPayload,
+                        serverTimestamp: firebase.firestore.FieldValue.serverTimestamp()
+                    });
+                    savedToCloud = true;
+                } catch (err) {
+                    console.warn('Firestore media write fallback to localStorage:', err);
+                    
+                }
+            }
+
+            if (!savedToCloud) {
+                saveLocalMedia(mediaPayload);
+                // Trigger notification locally as well
+                sendBrowserNotification(
+                    type === 'video' ? 'নতুন ভিডিও যুক্ত হয়েছে!' : 'নতুন ছবি যুক্ত হয়েছে!',
+                    `${title} — আনওয়ার আলি পিয়াদা-এর অনুষ্ঠান গ্যালারি`
+                );
+            }
+
+            document.getElementById('mediaTitle').value = '';
+            document.getElementById('mediaUrl').value = '';
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-cloud-arrow-up"></i> <span>ছবি / ভিডিও লিংক আপলোড করুন</span>';
+
+            showToast('মাশাআল্লাহ!', 'নতুন ছবি/ভিডিও লিংক গ্যালারিতে যুক্ত হয়েছে এবং নোটিফিকেশন পাঠানো হয়েছে।');
+            spawnCelebrationBurst();
+        }
+
+        function listenToMediaGallery() {
+            // Load local cache first for instant display
+            renderAllMedia(getLocalMedia());
+
+            if (isFirebaseReady && db) {
+                db.collection('media_gallery')
+                    .orderBy('createdAt', 'desc')
+                    .onSnapshot((snapshot) => {
+                        
+                        const items = [];
+                        snapshot.forEach(doc => items.push(doc.data()));
+                        renderAllMedia(items);
+
+                        // Fire browser notification on newly added media after initial load
+                        if (initialMediaLoaded) {
+                            snapshot.docChanges().forEach(change => {
+                                if (change.type === 'added') {
+                                    const data = change.doc.data();
+                                    const label = data.type === 'video' ? 'নতুন ভিডিও আপলোড হয়েছে!' : 'নতুন ছবি আপলোড হয়েছে!';
+                                    sendBrowserNotification(label, `${data.title} — আনওয়ার আলি পিয়াদা-এর অনুষ্ঠান`);
+                                    showToast(label, data.title);
+                                }
+                            });
+                        }
+                        initialMediaLoaded = true;
+                    }, (error) => {
+                        console.warn('Firestore media listener error:', error);
+                        
+                    });
+            }
+        }
+
+        // ==========================================
+        // 4. REALTIME DUA & BLESSINGS WALL
+        // ==========================================
+        const defaultDuas = [
+            {
+                name: 'মাওলানা আব্দুর রহমান',
+                attendance: '২২ ও ২৪ ডিসেম্বর উভয় দিন থাকব',
+                message: 'মাশাআল্লাহ, অত্যন্ত আনন্দের সংবাদ! আল্লাহ তায়ালা আনওয়ার আলি পিয়াদাকে কুরআনের নূরে আলোকিত করুন এবং উভয় জাহানে কামিয়াবি দান করুন। আমিন।'
+            },
+            {
+                name: 'হাজী মোহাম্মদ ইউসুফ',
+                attendance: '২৪ ডিসেম্বর দুপুরের দাওয়াতে থাকব',
+                message: 'আলহামদুলিল্লাহ! পিয়াদা পরিবারের জন্য অনেক অনেক মুবারকবাদ। মহান আল্লাহ এই কুরআন খতম ও জলসা কবুল করুন।'
+            }
+        ];
+
+        function renderDuaList(items) {
+            const duaList = document.getElementById('duaList');
+            duaList.innerHTML = '';
+
+            const combined = [...items, ...defaultDuas];
+            const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            const bnCount = combined.length.toString().replace(/\d/g, d => bnDigits[d]);
+            document.getElementById('duaCountBadge').innerText = `${bnCount}টি দোয়া`;
+
+            combined.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'bg-white p-4 rounded-xl border border-goldMain/35 shadow-sm';
+
+                const headerDiv = document.createElement('div');
+                headerDiv.className = 'flex flex-wrap justify-between items-center mb-1.5 gap-2';
+
+                const nameSpan = document.createElement('span');
+                nameSpan.className = 'font-bold text-emeraldDeep text-sm';
+                nameSpan.textContent = item.name;
+
+                const badgeSpan = document.createElement('span');
+                badgeSpan.className = 'text-[11px] bg-emeraldRich/10 text-emeraldRich px-2.5 py-0.5 rounded-full font-medium';
+                badgeSpan.textContent = item.attendance;
+
+                const msgP = document.createElement('p');
+                msgP.className = 'text-sm text-gray-700 leading-relaxed';
+                msgP.textContent = item.message;
+
+                headerDiv.appendChild(nameSpan);
+                headerDiv.appendChild(badgeSpan);
+                card.appendChild(headerDiv);
+                card.appendChild(msgP);
+                duaList.appendChild(card);
+            });
+        }
+
+        function getLocalDuas() {
+            try {
+                return JSON.parse(localStorage.getItem('anwar_dua_wall') || '[]');
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveLocalDua(item) {
+            const list = getLocalDuas();
+            list.unshift(item);
+            localStorage.setItem('anwar_dua_wall', JSON.stringify(list));
+            renderDuaList(list);
+        }
+
+        async function handleDuaSubmit(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('guestName');
+            const attendanceInput = document.getElementById('guestAttendance');
+            const messageInput = document.getElementById('guestMessage');
+            const btn = document.getElementById('duaSubmitBtn');
+
+            const name = nameInput.value.trim();
+            const attendance = attendanceInput.value;
+            const message = messageInput.value.trim();
+
+            if (!name || !message) return;
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>পাঠানো হচ্ছে...</span>';
+
+            const duaPayload = {
+                name: name,
+                attendance: attendance,
+                message: message,
+                createdAt: Date.now()
+            };
+
+            let savedToCloud = false;
+            if (isFirebaseReady && db) {
+                try {
+                    await db.collection('duas').add({
+                        ...duaPayload,
+                        serverTimestamp: firebase.firestore.FieldValue.serverTimestamp()
+                    });
+                    savedToCloud = true;
+                } catch (err) {
+                    console.warn('Firestore dua write fallback:', err);
+                }
+            }
+
+            if (!savedToCloud) {
+                saveLocalDua(duaPayload);
+            }
+
+            nameInput.value = '';
+            messageInput.value = '';
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> <span>দোয়া ও বার্তা পাঠান</span>';
+
+            showToast('জাযাকাল্লাহু খাইরান!', 'আপনার দোয়া ও বার্তা সফলভাবে যুক্ত হয়েছে।');
+            spawnCelebrationBurst();
+        }
+
+        function listenToDuas() {
+            renderDuaList(getLocalDuas());
+
+            if (isFirebaseReady && db) {
+                db.collection('duas')
+                    .orderBy('createdAt', 'desc')
+                    .onSnapshot((snapshot) => {
+                        const items = [];
+                        snapshot.forEach(doc => items.push(doc.data()));
+                        renderDuaList(items);
+                    }, (err) => {
+                        console.warn('Firestore dua listener error:', err);
+                    });
+            }
+        }
+
+        // ==========================================
+        // 5. PORTRAIT FALLBACK & LOCAL UPLOAD PREVIEW
+        // ==========================================
+        function handlePortraitFallback(imgElement) {
+            imgElement.classList.add('hidden');
+            const fallbackBox = document.getElementById('portraitFallbackBox');
+            if (fallbackBox) fallbackBox.classList.remove('hidden');
+        }
+
+        function previewHonoreePhoto(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = document.getElementById('honoreePhoto');
+                    const fallbackBox = document.getElementById('portraitFallbackBox');
+                    img.src = e.target.result;
+                    img.classList.remove('hidden');
+                    if (fallbackBox) fallbackBox.classList.add('hidden');
+                    showToast('মাশাআল্লাহ!', 'আনওয়ার আলি পিয়াদা-এর ছবিটি সুন্দরভাবে যুক্ত হয়েছে।');
+                    spawnCelebrationBurst();
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        // ==========================================
+        // 6. COUNTDOWN TIMER (22.12.2026 -> 24.12.2026)
+        // ==========================================
+        function updateCountdown() {
+            const jalsaDate = new Date('December 22, 2026 16:00:00').getTime();
+            const feastDate = new Date('December 24, 2026 12:00:00').getTime();
+            const now = new Date().getTime();
+
+            const stageLabel = document.getElementById('countdownStageLabel');
+            let targetDate = jalsaDate;
+
+            if (now >= jalsaDate && now < feastDate) {
+                targetDate = feastDate;
+                stageLabel.innerText = 'দুপুরের দাওয়াত (খাওয়ানো)-এর কাউন্টডাউন (২৪.১২.২০২৬)';
+            } else if (now >= feastDate) {
+                stageLabel.innerText = 'আলহামদুলিল্লাহ! অনুষ্ঠান সম্পন্ন হয়েছে';
+            }
+
+            const distance = targetDate - now;
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minutesEl = document.getElementById('cd-minutes');
+            const secondsEl = document.getElementById('cd-seconds');
+
+            if (distance <= 0) {
+                daysEl.innerText = '০০';
+                hoursEl.innerText = '০০';
+                minutesEl.innerText = '০০';
+                secondsEl.innerText = '০০';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            const toBnDigits = (num) => {
+                const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+                return num.toString().padStart(2, '0').replace(/\d/g, d => bnDigits[d]);
+            };
+
+            daysEl.innerText = toBnDigits(days);
+            hoursEl.innerText = toBnDigits(hours);
+            minutesEl.innerText = toBnDigits(minutes);
+            secondsEl.innerText = toBnDigits(seconds);
+        }
+
+        // ==========================================
+        // 7. UTILITIES: TOAST, COPY, MODAL & PARTICLES
+        // ==========================================
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toastBox');
+            document.getElementById('toastTitle').innerText = title;
+            document.getElementById('toastMessage').innerText = message;
+
+            toast.classList.remove('translate-y-28', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-28', 'opacity-0');
+            }, 4500);
+        }
+
+
+
+        // Personalized invitation: ?guest=Rakib,Karim&sender=Dilbar
+        (function applyPersonalInvitation() {
+            const params = new URLSearchParams(window.location.search);
+            const recipient = params.get('guest') || params.get('to') || params.get('name') || '';
+            const sender = params.get('sender') || params.get('from') || '';
+            const recipientEl = document.getElementById('inviteRecipient');
+            const senderEl = document.getElementById('inviteSender');
+
+            if (recipient.trim() && recipientEl) {
+                const names = recipient.split(/[,،؛;|]+/).map(x => x.trim()).filter(Boolean);
+                recipientEl.textContent = names.join(',') + ' এর দাওয়াত রইল';
+            }
+            if (sender.trim() && senderEl) {
+                senderEl.textContent = sender.trim();
+            }
+        })();
+
+        function toggleMediaForm() {
+            const form = document.getElementById('mediaForm');
+            const btn = document.getElementById('toggleMediaFormBtn');
+            const isHidden = form.style.display === 'none' || getComputedStyle(form).display === 'none';
+            form.style.display = isHidden ? 'block' : 'none';
+            btn.innerHTML = isHidden
+                ? '<i class="fa-solid fa-xmark"></i> ফর্ম বন্ধ করুন'
+                : '<i class="fa-solid fa-cloud-arrow-up"></i> ছবি বা ভিডিও যোগ করুন';
+            if (isHidden) form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function copyInvitationText() {
+            const inviteText = `আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহু\nসম্মানিত সুধী,\nমহান আল্লাহ তায়ালার অশেষ মেহেরবানি ও দয়ায় আমাদের অত্যন্ত আদরের আনওয়ার আলি পিয়াদা পবিত্র কালামে পাক (কুরআন শরীফ)-এর সবক সফলভাবে সমাপ্ত করেছে। আলহামদুলিল্লাহ!\nআগামী ২২শে ডিসেম্বর ২০২৬ (মঙ্গলবার) ওয়াজ মাহফিল ও পাগড়ি প্রদান অনুষ্ঠান এবং ২৪শে ডিসেম্বর ২০২৬ (বৃহস্পতিবার) দুপুরবেলা প্রীতিভোজের আয়োজন করা হয়েছে।\nউভয় অনুষ্ঠানে আপনার/আপনাদের সবান্ধব উপস্থিতি ও আন্তরিক দোয়া একান্ত কাম্য।`;
+            
+            const tempTextArea = document.createElement('textarea');
+            tempTextArea.value = inviteText;
+            document.body.appendChild(tempTextArea);
+            tempTextArea.select();
+            try {
+                document.execCommand('copy');
+                showToast('কপি সম্পন্ন হয়েছে!', 'দাওয়াতনামার বার্তাটি কপি হয়েছে, এখন হোয়াটসঅ্যাপ বা মেসেঞ্জারে শেয়ার করতে পারেন।');
+            } catch (err) {
+                showToast('দুঃখিত', 'মেসেজ কপি করা সম্ভব হয়নি।');
+            }
+            document.body.removeChild(tempTextArea);
+        }
+
+        // Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Particle Canvas Animation
+        const canvas = document.getElementById('particleCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor(x, y, isBurst = false) {
+                this.x = x !== undefined ? x : Math.random() * canvas.width;
+                this.y = y !== undefined ? y : Math.random() * canvas.height;
+                this.isBurst = isBurst;
+                this.size = isBurst ? (Math.random() * 6 + 3) : (Math.random() * 2.5 + 1);
+                this.speedX = isBurst ? (Math.random() - 0.5) * 8 : (Math.random() - 0.5) * 0.4;
+                this.speedY = isBurst ? (Math.random() * -8 - 2) : (-Math.random() * 0.5 - 0.15);
+                this.gravity = isBurst ? 0.18 : 0;
+                this.alpha = isBurst ? 1 : (Math.random() * 0.5 + 0.2);
+                this.decay = isBurst ? (Math.random() * 0.015 + 0.01) : 0;
+                const colors = ['#d4af37', '#fef08a', '#10b981', '#ffffff'];
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                this.speedY += this.gravity;
+                if (this.isBurst) {
+                    this.alpha -= this.decay;
+                } else {
+                    if (this.y < 0) this.y = canvas.height;
+                    if (this.x > canvas.width) this.x = 0;
+                    if (this.x < 0) this.x = canvas.width;
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, this.alpha);
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                if (this.isBurst) {
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                } else {
+                    ctx.moveTo(this.x, this.y - this.size);
+                    ctx.lineTo(this.x + this.size, this.y);
+                    ctx.lineTo(this.x, this.y + this.size);
+                    ctx.lineTo(this.x - this.size, this.y);
+                    ctx.closePath();
+                }
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        for (let i = 0; i < 32; i++) particles.push(new Particle());
+
+        function spawnCelebrationBurst() {
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            for (let i = 0; i < 60; i++) {
+                particles.push(new Particle(centerX, centerY, true));
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = particles.length - 1; i >= 0; i--) {
+                particles[i].update();
+                particles[i].draw();
+                if (particles[i].isBurst && particles[i].alpha <= 0) {
+                    particles.splice(i, 1);
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+
+        // Start everything on window load
+        window.onload = function() {
+            animateParticles();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            updateNotificationUI();
+            listenToMediaGallery();
+            listenToDuas();
+
+            // Automatically prompt for notification permission on visit if not yet decided
+            if ('Notification' in window && Notification.permission === 'default') {
+                setTimeout(() => {
+                    requestNotificationPermission(false);
+                }, 1500);
+            }
+        };
+    </script>
+</body>
+</html>
